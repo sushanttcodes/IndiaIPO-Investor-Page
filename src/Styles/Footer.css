@@ -1,0 +1,150 @@
+.footer {
+  background-color: #1a1e66;
+  color: white;
+  padding: 4rem 1.5rem 2.5rem;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Top Section */
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.footer-top h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: .5rem;
+}
+
+.footer-top p {
+  color: #d1d5db;
+}
+
+.footer-btn {
+  background-color: #ff3c3c;
+  color: white;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+  margin-top: 1rem;
+}
+
+.footer-btn:hover {
+  background-color: #ff3535e0;
+}
+
+@media (min-width: 768px) {
+  .footer-top {
+    flex-direction: row;
+    text-align: left;
+  }
+}
+
+/* Grid Layout */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Logo */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.footer-logo span {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Lists */
+.footer-list h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  border-bottom: 2px solid #1b67fd;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.footer-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.footer-list a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-list a:hover {
+  color: #1b67fd;
+}
+
+/* Contact */
+.footer-contact li {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-contact i {
+  margin-right: 0.5rem;
+  color: white;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.85rem;
+  border-top: 1px solid #374151;
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+}
+
+
+
+.footer-list ul li{
+      color: rgba(255, 255, 255, 0.801);
+    }
+    .footer-list ul li:hover{
+      color: rgb(255, 255, 255);
+    }
